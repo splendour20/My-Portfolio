@@ -13,7 +13,7 @@ const Header = () => {
       className="relative h-screen bg-cover bg-center"
       style={{
         backgroundImage:
-          "url(https://res.cloudinary.com/dbpcptmco/image/upload/v1761906878/nano-banana-2025-10-30T15-17-01_obsg9r.png)",
+          "url(https://res.cloudinary.com/dtj3rqovs/image/upload/v1762199579/franchesca_vfo6mz.jpg)",
       }}
     >
       <div className="absolute bg-black/50 inset-0"></div>
@@ -77,7 +77,7 @@ const Header = () => {
 
       <div className="relative z-10 flex flex-col items-center justify-center h-full  text-center px-4">
         <Slide direction="down" duration={1000} delay={200}>
-          <h1 className="text-5xl font-bold mb-4">I'm Valerian Adimike</h1>
+          <h1 className="text-5xl font-bold mb-4">I'm Francisca Ifionu</h1>
         </Slide>
         <Slide direction="up">
           <h2 className="text-4xl font-bold mb-6">A Front-end Developer</h2>

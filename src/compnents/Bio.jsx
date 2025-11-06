@@ -17,7 +17,7 @@ const Bio = () => {
 
       <div className="flex-1 flex justify-center">
         <img
-          src="https://res.cloudinary.com/dbpcptmco/image/upload/v1761906180/WhatsApp_Image_2025-10-31_at_11.21.37_79969e94_glkzyl.jpg"
+          src="https://res.cloudinary.com/dtj3rqovs/image/upload/v1762199579/franchesca_vfo6mz.jpg"
           alt="Profile"
           className="rounded-md shadow-md max-w-md w-full"
         />
