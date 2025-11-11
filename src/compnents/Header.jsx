@@ -51,7 +51,7 @@ const Header = () => {
       className="relative h-screen bg-cover bg-center"
       style={{
         backgroundImage:
-          "url(https://res.cloudinary.com/dtj3rqovs/image/upload/v1762199579/franchesca_vfo6mz.jpg)",
+          "url(https://res.cloudinary.com/drhsrqln0/image/upload/v1762808174/WhatsApp_Image_2025-11-10_at_18.09.21_55b335e3_vt3brm.jpg)",
       }}
     >
       <div className="absolute bg-black/50 inset-0"></div>
@@ -69,7 +69,7 @@ const Header = () => {
             scrolled ? "text-lg px-2 py-0.5" : "text-xl px-3 py-1"
           }`}
         >
-          FRANCISCA
+          SPLENDOUR_MEDIA
         </div>
 
         {/* Desktop Nav */}
@@ -123,7 +123,7 @@ const Header = () => {
         className="relative z-10 flex flex-col items-center justify-center h-full text-center px-4"
       >
         <Slide direction="down" duration={1000} delay={200}>
-          <h1 className="text-5xl font-bold mb-4">I'm Francisca Ifionu</h1>
+          <h1 className="text-5xl font-bold mb-4">I'm Splendour_Media</h1>
         </Slide>
         <Slide direction="up">
           <h2 className="text-4xl font-bold mb-6">A Front-end Developer</h2>

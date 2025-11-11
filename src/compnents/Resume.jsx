@@ -15,7 +15,7 @@ const Resume = () => {
         {/* Column 1 - Image */}
         <div className="">
           <img
-            src="https://res.cloudinary.com/dtj3rqovs/image/upload/v1762199579/franchesca_vfo6mz.jpg"
+            src="https://res.cloudinary.com/drhsrqln0/image/upload/v1762808174/WhatsApp_Image_2025-11-10_at_18.09.21_55b335e3_vt3brm.jpg"
             alt="Profile"
             className="rounded-lg shadow-md w-full max-w-sm object-cover"
           />
